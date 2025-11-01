@@ -1,0 +1,198 @@
+/* Titan Pest Control - Website Styles */
+
+/* GLOBAL STYLES */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f8f8f8;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* HEADER */
+header {
+  background-color: black;
+  background-size: auto;
+  color: green;
+  text-align: center;
+  padding: 100px 20px 60px;
+  background-size: cover;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.3);
+}
+header h1 {
+  margin: 0;
+  font-size: 2.5em;
+  text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+}
+header p {
+  font-size: 1.2em;
+  margin-top: 10px;
+}
+
+/* NAVIGATION */
+nav {
+  background: #28a745;
+  padding: 10px 0;
+  text-align: center;
+}
+nav a {
+  color: #fff;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* MAIN CONTENT */
+main {
+  text-align: center;
+  padding: 20px;
+  max-width: 900px;
+  margin: auto;
+}
+
+  .container{
+}
+#map{
+border: 1px;
+width: 1200px;
+height: 350px;
+
+}
+/* CONTACT SECTION */
+.contact {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  margin-top: 15px;
+  max-width: 400px;
+  width: 100%;
+}
+.phone {
+  color: #28a745;
+  font-weight: bold;
+}
+
+/* FORM */
+form {
+  margin-top: 15px;
+  text-align: left;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 1em;
+}
+button {
+  width: 100%;
+  padding: 10px;
+  background: #28a745;
+  color: white;
+  font-size: 1em;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: #218838;
+}
+
+/* FOOTER */
+footer {
+  margin-top: 30px;
+  background: #2b2b2b;
+  color: #fff;
+  text-align: center;
+  padding: 15px;
+  font-size: 0.9em;
+}
+
+/* PAGE SECTIONS */
+section {
+  display: none;
+}
+section.active {
+  display: block;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 600px) {
+  header {
+    padding: 60px 10px 40px;
+    background-size: contain;
+  }
+  header h1 {
+    font-size: 1.8em;
+  }
+  .contact {
+    width: 90%;
+  }
+}
+<style>
+    /* Reset default browser padding/margin */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.6;
+    }
+
+    header, footer {
+      background-color: black;
+      color: green;
+      text-align: center;
+      padding: 1rem;
+      background-size: auto;
+    }
+
+    main {
+      padding: 1rem;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 1rem;
+    }
+
+    .box {
+      background-color: #f4f4f4;
+      padding: 1rem;
+      flex: 1 1 300px; /* grows and shrinks, min width 300px */
+      border-radius: 8px;
+      text-align: center;
+    }
+
+    img.responsive {
+      width: 100%;
+      height: auto;
+      border-radius: 8px;
+    }
+
+    /* Example: Mobile adjustments */
+    @media (max-width: 600px) {
+      header, footer {
+        font-size: 0.9rem;
+        padding: 0.8rem;
+      }
+
+      main {
+        padding: 0.5rem;
+      }
+    }
+  </style>
